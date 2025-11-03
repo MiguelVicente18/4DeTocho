@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/listito"
+        android:title=" Correcto"
+        android:icon="@drawable/palomita"
+        app:showAsAction="ifRoom"/>
+    <item
+        android:id="@+id/tachecito"
+        android:title="Incorrecto"
+        android:icon="@drawable/tache"
+        app:showAsAction="ifRoom"/>
+    <item
+        android:id="@+id/sumitaMenucito"
+        android:title="Sumita"
+        app:showAsAction="never"/>
+    <item
+        android:id="@+id/restitaMenucito"
+        android:title="Restita"
+        app:showAsAction="never"/>
+
+
+</menu>

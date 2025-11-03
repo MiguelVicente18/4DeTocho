@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:layout_margin="30dp"
+    tools:context=".Doble">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:textSize="30dp"
+        android:layout_gravity="center"
+        android:layout_marginTop="30dp"
+        android:text="Numeros al Doble "/>
+
+    <EditText
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:hint="Ingresa un Numerito Cualquiera"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="100dp"
+        android:id="@+id/numeritoDoble"/>
+    <ImageView
+        android:id="@+id/ivDobleAnim"
+        android:layout_width="110dp"
+        android:layout_height="110dp"
+        android:src="@drawable/chavito"
+        android:layout_marginTop="180dp" />
+    <TextView
+        android:id="@+id/resultadoDoble"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="300dp"
+        android:textSize="24dp"
+        android:layout_gravity="center_horizontal"
+        android:text="" />
+    <Button
+        android:id="@+id/calcularDoble"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="350dp"
+        android:padding="15dp"
+        android:layout_gravity="center_horizontal"
+        android:text="Resultado"/>
+    <Button
+        android:id="@+id/regresarMenuM"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="450dp"
+        android:padding="15dp"
+        android:layout_gravity="center_horizontal"
+        android:text="Regresar a elecciones anteriores"/>
+
+</FrameLayout>

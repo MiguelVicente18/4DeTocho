@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:layout_margin="30dp"
+    tools:context=".Triple">
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:textSize="30dp"
+        android:layout_gravity="center"
+        android:layout_marginTop="30dp"
+        android:text="Numeros al Triple "/>
+    <ImageView
+        android:id="@+id/ivTripleAnim"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:src="@drawable/turbo"
+        android:layout_marginTop="180dp" />
+    <EditText
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:hint="Ingresa un Numerito Cualquiera"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="100dp"
+        android:id="@+id/numeritoTriple"/>
+    <TextView
+        android:id="@+id/resultadoTriple"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="300dp"
+        android:textSize="24dp"
+        android:layout_gravity="center_horizontal"
+        android:text=""/>
+    <Button
+        android:id="@+id/calcularTriple"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="350dp"
+        android:padding="15dp"
+        android:layout_gravity="center_horizontal"
+        android:text="Resultado"/>
+    <Button
+        android:id="@+id/regresarMenuMT"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="450dp"
+        android:padding="15dp"
+        android:layout_gravity="center_horizontal"
+        android:text="Regresar a elecciones anteriores"/>
+</FrameLayout>

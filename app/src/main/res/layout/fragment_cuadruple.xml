@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_margin="30dp"
+    android:orientation="vertical"
+    tools:context=".Cuadruple">
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:textSize="30dp"
+        android:layout_gravity="center"
+        android:layout_marginTop="30dp"
+        android:text="Numeros al Cuadruple "/>
+    <ImageView
+        android:id="@+id/ivCuadruAnim"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:src="@drawable/steve"
+        android:layout_marginTop="180dp" />
+    <EditText
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:hint="Ingresa un Numerito Cualquiera"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="100dp"
+        android:id="@+id/numeritoCuadruple"/>
+    <TextView
+        android:id="@+id/resultadoCuadruple"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="300dp"
+        android:textSize="24dp"
+        android:layout_gravity="center_horizontal"
+        android:text="" />
+    <Button
+        android:id="@+id/calcularCuadruple"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="350dp"
+        android:padding="15dp"
+        android:layout_gravity="center_horizontal"
+        android:text="Resultado"/>
+    <Button
+        android:id="@+id/regresarMenuMC"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="450dp"
+        android:padding="15dp"
+        android:layout_gravity="center_horizontal"
+        android:text="Regresar a elecciones anteriores"/>
+
+</FrameLayout>

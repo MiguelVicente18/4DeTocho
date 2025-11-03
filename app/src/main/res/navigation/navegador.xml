@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/navegador"
+    app:startDestination="@id/menuPrincipal">
+
+    <fragment
+        android:id="@+id/menuPrincipal"
+        android:name="com.example.a4detocho.MenuPrincipal"
+        android:label="fragment_menu_principal"
+        tools:layout="@layout/fragment_menu_principal" >
+        <action
+            android:id="@+id/action_menuPrincipal_to_animaciones"
+            app:destination="@id/animaciones" />
+        <action
+            android:id="@+id/action_menuPrincipal_to_calcuadorasuprema"
+            app:destination="@id/calcuadorasuprema" />
+        <action
+            android:id="@+id/action_menuPrincipal_to_calculadoramultiplicadora"
+            app:destination="@id/calculadoramultiplicadora" />
+        <action
+            android:id="@+id/action_menuPrincipal_to_listViewImagenes"
+            app:destination="@id/listViewImagenes" />
+        <action
+            android:id="@+id/action_menuPrincipal_to_menucitoButones"
+            app:destination="@id/menucitoButones" />
+    </fragment>
+    <fragment
+        android:id="@+id/animaciones"
+        android:name="com.example.a4detocho.animaciones"
+        android:label="fragment_animaciones"
+        tools:layout="@layout/fragment_animaciones" >
+        <action
+            android:id="@+id/action_animaciones_to_menuPrincipal"
+            app:destination="@id/menuPrincipal" />
+    </fragment>
+    <fragment
+        android:id="@+id/calcuadorasuprema"
+        android:name="com.example.a4detocho.suma"
+        android:label="fragment_calcuadorasuprema"
+        tools:layout="@layout/fragment_suma" >
+        <action
+            android:id="@+id/action_calcuadorasuprema_to_menuPrincipal"
+            app:destination="@id/menuPrincipal" />
+        <action
+            android:id="@+id/action_calcuadorasuprema_to_resta3"
+            app:destination="@id/resta" />
+        <action
+            android:id="@+id/action_calcuadorasuprema_to_multiplicacion3"
+            app:destination="@id/multiplicacion" />
+        <action
+            android:id="@+id/action_calcuadorasuprema_to_division2"
+            app:destination="@id/division" />
+    </fragment>
+    <fragment
+        android:id="@+id/calculadoramultiplicadora"
+        android:name="com.example.a4detocho.calculadoramultiplicadora"
+        android:label="fragment_calculadoramultiplicadora"
+        tools:layout="@layout/fragment_calculadoramultiplicadora" >
+        <action
+            android:id="@+id/action_calculadoramultiplicadora_to_menuPrincipal"
+            app:destination="@id/menuPrincipal" />
+        <action
+            android:id="@+id/action_calculadoramultiplicadora_to_doble"
+            app:destination="@id/doble" />
+        <action
+            android:id="@+id/action_calculadoramultiplicadora_to_triple"
+            app:destination="@id/triple" />
+        <action
+            android:id="@+id/action_calculadoramultiplicadora_to_cuadruple"
+            app:destination="@id/cuadruple" />
+    </fragment>
+    <fragment
+        android:id="@+id/doble"
+        android:name="com.example.a4detocho.Doble"
+        android:label="fragment_doble"
+        tools:layout="@layout/fragment_doble" >
+        <action
+            android:id="@+id/action_doble_to_calculadoramultiplicadora"
+            app:destination="@id/calculadoramultiplicadora" />
+    </fragment>
+    <fragment
+        android:id="@+id/triple"
+        android:name="com.example.a4detocho.Triple"
+        android:label="fragment_triple"
+        tools:layout="@layout/fragment_triple" >
+        <action
+            android:id="@+id/action_triple_to_calculadoramultiplicadora"
+            app:destination="@id/calculadoramultiplicadora" />
+    </fragment>
+    <fragment
+        android:id="@+id/cuadruple"
+        android:name="com.example.a4detocho.Cuadruple"
+        android:label="fragment_cuadruple"
+        tools:layout="@layout/fragment_cuadruple" >
+        <action
+            android:id="@+id/action_cuadruple_to_calculadoramultiplicadora"
+            app:destination="@id/calculadoramultiplicadora" />
+    </fragment>
+    <fragment
+        android:id="@+id/resta"
+        android:name="com.example.a4detocho.resta"
+        android:label="fragment_resta"
+        tools:layout="@layout/fragment_resta" >
+        <action
+            android:id="@+id/action_resta_to_calcuadorasuprema2"
+            app:destination="@id/calcuadorasuprema" />
+        <action
+            android:id="@+id/action_resta_to_multiplicacion2"
+            app:destination="@id/multiplicacion" />
+        <action
+            android:id="@+id/action_resta_to_division2"
+            app:destination="@id/division" />
+    </fragment>
+    <fragment
+        android:id="@+id/multiplicacion"
+        android:name="com.example.a4detocho.multiplicacion"
+        android:label="fragment_multiplicacion"
+        tools:layout="@layout/fragment_multiplicacion" >
+        <action
+            android:id="@+id/action_multiplicacion_to_division"
+            app:destination="@id/division" />
+        <action
+            android:id="@+id/action_multiplicacion_to_calcuadorasuprema"
+            app:destination="@id/calcuadorasuprema" />
+        <action
+            android:id="@+id/action_multiplicacion_to_resta2"
+            app:destination="@id/resta" />
+    </fragment>
+    <fragment
+        android:id="@+id/division"
+        android:name="com.example.a4detocho.division"
+        android:label="fragment_division"
+        tools:layout="@layout/fragment_division" >
+        <action
+            android:id="@+id/action_division_to_calcuadorasuprema"
+            app:destination="@id/calcuadorasuprema" />
+        <action
+            android:id="@+id/action_division_to_multiplicacion"
+            app:destination="@id/multiplicacion" />
+        <action
+            android:id="@+id/action_division_to_resta"
+            app:destination="@id/resta" />
+    </fragment>
+    <fragment
+        android:id="@+id/listViewImagenes"
+        android:name="com.example.a4detocho.ListViewImagenes"
+        android:label="fragment_list_view_imagenes"
+        tools:layout="@layout/fragment_list_view_imagenes" >
+        <action
+            android:id="@+id/action_listViewImagenes_to_menuPrincipal"
+            app:destination="@id/menuPrincipal" />
+    </fragment>
+    <fragment
+        android:id="@+id/menucitoButones"
+        android:name="com.example.a4detocho.menucitoButones"
+        android:label="fragment_menucito_butones"
+        tools:layout="@layout/fragment_menucito_butones" >
+        <action
+            android:id="@+id/action_menucitoButones_to_menuPrincipal"
+            app:destination="@id/menuPrincipal" />
+    </fragment>
+</navigation>

@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:layout_margin="30dp"
+    tools:context=".resta">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:textSize="30dp"
+        android:layout_gravity="center"
+        android:text="Calculadora Resta "/>
+    <EditText
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:hint="Ingresa un Numerito"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="60dp"
+        android:id="@+id/numeritoCal3"/>
+    <EditText
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:hint="Ingresa un Numerito"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="120dp"
+        android:id="@+id/numeritoCal4"/>
+    <ImageView
+        android:id="@+id/ivRestaAnim"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:src="@drawable/hey"
+        android:layout_marginTop="200dp" />
+    <TextView
+        android:id="@+id/resultadoResta"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="300dp"
+        android:textSize="24dp"
+        android:layout_gravity="center_horizontal"
+        android:text="" />
+    <Button
+        android:id="@+id/calcularResta"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="350dp"
+        android:padding="15dp"
+        android:layout_gravity="center_horizontal"
+        android:text="Resultado"/>
+    <Button
+        android:id="@+id/regresarMenuR"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="410dp"
+        android:padding="15dp"
+        android:layout_gravity="center_horizontal"
+        android:text="Regresar al Menu Principal"/>
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="500dp">
+        <Button
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="+"
+            android:textSize="30dp"
+            android:id="@+id/sumita1"/>
+        <Button
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_weight="2"
+            android:text="-"
+            android:textSize="30dp"
+            android:id="@+id/restita1"/>
+        <Button
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_weight="3"
+            android:text="*"
+            android:textSize="30dp"
+            android:id="@+id/multi1"/>
+        <Button
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_weight="4"
+            android:text="/"
+            android:textSize="30dp"
+            android:id="@+id/divi1"/>
+    </LinearLayout>
+
+</FrameLayout>

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".calculadoramultiplicadora">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:text="Calculadora Multiplicadora"
+        android:layout_margin="10dp"
+        android:textSize="30dp"/>
+
+    <Button
+        android:id="@+id/doble"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="120dp"
+        android:padding="15dp"
+        android:layout_gravity="center_horizontal"
+        android:text="Doble"/>
+
+    <Button
+        android:id="@+id/triple"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="250dp"
+        android:padding="15dp"
+        android:text="Triple" />
+
+    <Button
+        android:id="@+id/cuadruple"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="370dp"
+        android:padding="15dp"
+        android:layout_gravity="center_horizontal"
+        android:text="Cuadruple"/>
+
+    <Button
+        android:id="@+id/regresarMenuM"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="500dp"
+        android:padding="15dp"
+        android:layout_gravity="center_horizontal"
+        android:text="Regresar al Menu"/>
+
+
+</FrameLayout>
